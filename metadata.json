@@ -1,0 +1,7 @@
+{
+  "name": "Nexus EMS - Advanced Workforce Management",
+  "description": "A professional Employee Management System with Firebase integration, AI-powered OCR for form processing, and advanced PDF reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
